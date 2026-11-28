@@ -1,0 +1,5 @@
+order_id,customer,product,quantity,amount
+1001,Asha,Keyboard,2,1500.00
+1002,Ravi,Mouse,1,450.00
+1003,Meena,Monitor,1,9800.00
+1004,Kiran,Laptop Stand,3,2100.00

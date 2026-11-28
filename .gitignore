@@ -1,0 +1,19 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Airflow logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
